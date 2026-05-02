@@ -61,12 +61,12 @@ The Shop contains the following towers:
 
 ### Purchasing Rules
 - [ ] A tower can only be purchased if the player has enough money
-- [ ] If the player has sufficient funds:
-  - The tower is selectable
-  - The purchase can be completed
-- [ ] If the player does not have enough money:
-  - The tower option is disabled (unselectable)
-  - The player cannot purchase it
+- If the player has sufficient funds:
+  - [ ] The tower is selectable
+  - [ ] The purchase can be completed
+- If the player does not have enough money:
+  - [ ] The tower option is disabled (unselectable)
+  - [ ] The player cannot purchase it
 
 ### Economy Behavior
 - Purchasing a tower ``reduces the player’s money`` by the tower’s price
