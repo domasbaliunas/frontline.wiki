@@ -39,3 +39,39 @@ Each category:
 - [ ] Disabling `Entities animations` stops tower projectiles from being rendered on the screen
 - [ ] Disabling `Damage popup` stops rendering damage done to enemies popups
 - [ ] Disabling `Wave complete popup` stops the "Wave complete" text from appearing after a wave is defeated during 1x speed
+
+
+
+## Shop System
+
+> Tester:
+>
+> Status: WIP
+
+### Opening and Closing the Shop
+- [ ] A Shop button is displayed on the right middle side of the screen
+- [ ] Clicking the button opens a popup menu on the right side
+- [ ] When the Shop is open, it can be closed using the inverted arrow button
+
+### Available Towers
+The Shop contains the following towers:
+- [ ] ``Tower``
+- [ ] ``Money Factory``
+- [ ] ``Sniper Tower``
+
+### Purchasing Rules
+- [ ] A tower can only be purchased if the player has enough money
+- [ ] If the player has sufficient funds:
+  - The tower is selectable
+  - The purchase can be completed
+- [ ] If the player does not have enough money:
+  - The tower option is disabled (unselectable)
+  - The player cannot purchase it
+
+### Economy Behavior
+- Purchasing a tower ``reduces the player’s money`` by the tower’s price
+
+### Tower Pricing
+- [ ] The ``Tower`` costs 10 coins
+- [ ] The ``Money Factory`` costs 100 coins
+- [ ] The ``Sniper Tower`` costs 50 coins
