@@ -75,3 +75,30 @@ The Shop contains the following towers:
 - [ ] The ``Tower`` costs 10 coins
 - [ ] The ``Money Factory`` costs 100 coins
 - [ ] The ``Sniper Tower`` costs 50 coins
+
+## Tower Selection Popup Menu
+
+> Tester:
+>
+> Status: WIP
+
+### Selecting a Tower
+- [ ] Left mouse button click on a tower, selects it
+
+### Popup Window
+- [ ] A square UI window appears when a tower is selected
+- [ ] The window displays the tower information
+- [ ] A button that sells the selected tower for 70% of its value
+
+### Tower Information Display
+
+#### Tower and Sniper Tower
+- [ ] Displays:
+  - ``Tower: (name)``
+  - ``Damage: (damage)``
+  - ``Range: (range)``
+
+#### Money Factory
+- [ ] Displays:
+  - ``Tower: (name)``
+  - ``Money/Minute: (money per minute)``
