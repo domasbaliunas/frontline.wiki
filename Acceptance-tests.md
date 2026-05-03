@@ -179,36 +179,36 @@ The Shop contains the following towers:
 > Status: WIP
 
 ### Spawn Conditions
-- [ ] The boss appears after all 20 waves are successfully completed
+- [x] The boss appears after all 20 waves are successfully completed
 
 ### Boss Stats and Behavior
-- [ ] The boss has ``50,000`` health points
-- [ ] The boss moves slowly across the map
+- [x] The boss has ``50,000`` health points
+- [x] The boss moves slowly across the map
 - [ ] The boss completes the entire path in ``3 minutes``
-- [ ] When the boss health reaches ``0``, it dies and is removed from the map
+- [x] When the boss health reaches ``0``, it dies and is removed from the map
 
 ### Rewards
 - [ ] Defeating the boss grants the player ``2500 coins``
 
 ### Boss Health UI
-- [ ] A ``progress bar`` style health bar is displayed
-- [ ] The health bar is positioned at the top of the screen
-- [ ] The remaining health is shown as a percentage
-- [ ] The remaining health is also displayed as a numeric value
-- [ ] The health bar color is red
-- [ ] The health bar disappears when the boss is defeated
+- [x] A ``progress bar`` style health bar is displayed
+- [x] The health bar is positioned at the top of the screen
+- [x] The remaining health is shown as a percentage
+- [x] The remaining health is also displayed as a numeric value
+- [x] The health bar color is red
+- [x] The health bar disappears when the boss is defeated
 
 ### Boss Death Conditions
-- [ ] The boss is considered defeated when its health reaches ``0``
+- [x] The boss is considered defeated when its health reaches ``0``
 
 ### Death Animation
-- [ ] A skull animation appears at the boss death location
-- [ ] The animation appears within ``70 ms`` after the boss dies
-- [ ] The skull animation is visible for ``2.5 seconds``
-- [ ] After the duration, the animation disappears within ``50 ms``
-- [ ] The skull sprite is ``25% larger`` than the boss sprite (width and height)
-- [ ] The animation only appears at the exact boss death location
-- [ ] The animation is triggered only when the boss is defeated
+- [x] A skull animation appears at the boss death location
+- [x] The animation appears within ``70 ms`` after the boss dies
+- [x] The skull animation is visible for ``2.5 seconds``
+- [x] After the duration, the animation disappears within ``50 ms``
+- [x] The skull sprite is ``25% larger`` than the boss sprite (width and height)
+- [x] The animation only appears at the exact boss death location
+- [x] The animation is triggered only when the boss is defeated
 
 ## Victory Screen
 
