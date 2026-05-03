@@ -18,7 +18,7 @@ Each category:
 
 > Tester: Domas
 >
-> Status: WIP
+> Status: WIP oojbobon
 
 - [ ] Music starts playing upon opening the game
 - [ ] `New game` button opens the game map
