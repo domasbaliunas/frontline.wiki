@@ -81,7 +81,7 @@ The Shop contains the following towers:
 > Status: WIP
 
 ### Selecting a Tower
-- [ ] Left mouse button click on a tower, selects it
+- [x] Left mouse button click on a tower, selects it
 
 ### Popup Window
 - [ ] A square UI window appears when a tower is selected
