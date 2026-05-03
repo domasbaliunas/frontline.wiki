@@ -18,13 +18,13 @@ Each category:
 
 > Tester: Domas
 >
-> Status: WIP
+> Status: PASS
 
-- [ ] Music starts playing upon opening the game
-- [ ] `New game` button opens the game map
-- [ ] `Options` button opens the options menu
-- [ ] `Exit game` button closes the game window
-- [ ] Background photo is displayed with the game title  
+- [x] Music starts playing upon opening the game
+- [x] `New game` button opens the game map
+- [x] `Options` button opens the options menu
+- [x] `Exit game` button closes the game window
+- [x] Background photo is displayed with the game title  
 
 ## Options menu
 
