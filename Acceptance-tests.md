@@ -78,26 +78,26 @@ The Shop contains the following towers:
 
 > Tester: Dovydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Selecting a Tower
 - [x] Left mouse button click on a tower, selects it
 
 ### Popup Window
-- [ ] A square UI window appears when a tower is selected
-- [ ] The window displays the tower information
-- [ ] A button that sells the selected tower for 70% of its value
+- [x] A square UI window appears when a tower is selected
+- [x] The window displays the tower information
+- [x] A button that sells the selected tower for 70% of its value
 
 ### Tower Information Display
 
 #### Tower and Sniper Tower
-- [ ] Displays:
+- [x] Displays:
   - ``Tower: (name)``
   - ``Damage: (damage)``
   - ``Range: (range)``
 
 #### Money Factory
-- [ ] Displays:
+- [x] Displays:
   - ``Tower: (name)``
   - ``Money/Minute: (money per minute)``
 
