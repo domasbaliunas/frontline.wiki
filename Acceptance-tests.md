@@ -335,7 +335,7 @@ The Shop contains the following towers:
 
 > Tester: Domas
 >
-> Status: WIP
+> Status: PASS
 
 ### Button Appearance
 - [x] A ``green`` ``Wave Start`` button is displayed on the screen
