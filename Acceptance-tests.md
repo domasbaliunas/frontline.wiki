@@ -28,7 +28,7 @@ Each category:
 
 ## Options menu
 
-> Tester: 
+> Tester: Nojus
 >
 > Status: WIP
 
@@ -44,7 +44,7 @@ Each category:
 
 ## Shop System
 
-> Tester:
+> Tester: Tautvydas
 >
 > Status: WIP
 
@@ -78,7 +78,7 @@ The Shop contains the following towers:
 
 ## Tower Selection Popup Menu
 
-> Tester:
+> Tester: Dovydas
 >
 > Status: WIP
 
@@ -105,7 +105,7 @@ The Shop contains the following towers:
 
 ## Hit Point counter
 
-> Tester:
+> Tester: Domas
 >
 > Status: WIP
 
@@ -123,7 +123,7 @@ The Shop contains the following towers:
 
 ## Currency System
 
-> Tester:
+> Tester: Nojus
 >
 > Status: WIP
 
@@ -150,7 +150,7 @@ The Shop contains the following towers:
 
 ## Pause Menu
 
-> Tester:
+> Tester: Tautvydas
 >
 > Status: WIP
 
@@ -176,7 +176,7 @@ The Shop contains the following towers:
 
 ## Boss System
 
-> Tester:
+> Tester: Dovydas
 >
 > Status: WIP
 
@@ -214,7 +214,7 @@ The Shop contains the following towers:
 
 ## Victory Screen
 
-> Tester:
+> Tester: Domas
 >
 > Status: WIP
 
@@ -247,7 +247,7 @@ The Shop contains the following towers:
 
 ## Game Over Screen
 
-> Tester:
+> Tester: Nojus
 >
 > Status: WIP
 
@@ -284,7 +284,7 @@ The Shop contains the following towers:
 
 ## Auto Wave Button
 
-> Tester:
+> Tester: Tautvydas
 >
 > Status: WIP
 
@@ -308,7 +308,7 @@ The Shop contains the following towers:
 
 ## 2x Speed Button
 
-> Tester:
+> Tester: Dovydas
 >
 > Status: WIP
 
@@ -333,7 +333,7 @@ The Shop contains the following towers:
 
 ## Wave Start Button
 
-> Tester:
+> Tester: Domas
 >
 > Status: WIP
 
@@ -354,7 +354,7 @@ The Shop contains the following towers:
 
 ## Wave System
 
-> Tester:
+> Tester: Nojus
 >
 > Status: WIP
 
@@ -375,7 +375,7 @@ The Shop contains the following towers:
 
 ## Wave System
 
-> Tester:
+> Tester: Tautvydas
 >
 > Status: WIP
 
