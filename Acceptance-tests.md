@@ -216,34 +216,34 @@ The Shop contains the following towers:
 
 > Tester: Domas
 >
-> Status: WIP
+> Status: PASS
 
 ### Win and Lose Conditions
-- [ ] The player wins the game when the boss is defeated
-- [ ] The player loses the game when their lives reach ``0``
+- [x] The player wins the game when the boss is defeated
+- [x] The player loses the game when their lives reach ``0``
 
 ### Game State on Victory
-- [ ] All projectiles are removed from the scene
-- [ ] The following UI elements are removed:
-  - [ ] ``Game Start`` / ``Auto Start`` buttons and their labels
-  - [ ] ``Settings Menu`` button
-  - [ ] ``Shop`` button
-- [ ] If the tower menu is open, it is closed
+- [x] All projectiles are removed from the scene
+- [x] The following UI elements are removed:
+  - [x] ``Game Start`` / ``Auto Start`` buttons and their labels
+  - [x] ``Settings Menu`` button
+  - [x] ``Shop`` button
+- [x] If the tower menu is open, it is closed
 
 ### Victory Screen Appearance
-- [ ] The victory screen appears in the center of the screen
-- [ ] The text ``Victory!`` is displayed
-- [ ] Font style is ``medieval``
-- [ ] Font color is ``yellow`` with a ``black outline``
+- [x] The victory screen appears in the center of the screen
+- [x] The text ``Victory!`` is displayed
+- [x] Font style is ``medieval``
+- [x] Font color is ``yellow`` with a ``black outline``
 
 ### Visual Effects
-- [ ] Confetti is emitted from both the left and right sides of the screen
-- [ ] Confetti falls downward
-- [ ] Confetti is removed from the scene when it leaves the visible screen area
+- [x] Confetti is emitted from both the left and right sides of the screen
+- [x] Confetti falls downward
+- [x] Confetti is removed from the scene when it leaves the visible screen area
 
 ### Menu Navigation
-- [ ] The victory screen contains a ``Menu`` button
-- [ ] Clicking ``Menu`` returns the player to the main menu
+- [x] The victory screen contains a ``Menu`` button
+- [x] Clicking ``Menu`` returns the player to the main menu
 
 ## Game Over Screen
 
