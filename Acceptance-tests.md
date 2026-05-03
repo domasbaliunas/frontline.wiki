@@ -30,17 +30,15 @@ Each category:
 
 > Tester: Nojus
 >
-> Status: WIP
+> Status: PASS
 
-- [ ] Pressing `Mute` turns off all audible sound for the game
-- [ ] Pressing `Unmute` causes game sounds to be audible
-- [ ] Moving the volume slider changes the audible game volume accordingly
-- [ ] Disabling `Screen animations` causes game map objects to be unanimated
-- [ ] Disabling `Entities animations` stops tower projectiles from being rendered on the screen
-- [ ] Disabling `Damage popup` stops rendering damage done to enemies popups
-- [ ] Disabling `Wave complete popup` stops the "Wave complete" text from appearing after a wave is defeated during 1x speed
-
-
+- [x] Pressing `Mute` turns off all audible sound for the game
+- [x] Pressing `Unmute` causes game sounds to be audible
+- [x] Moving the volume slider changes the audible game volume accordingly
+- [x] Disabling `Screen animations` causes game map objects to be unanimated
+- [x] Disabling `Entities animations` stops tower projectiles from being rendered on the screen
+- [x] Disabling `Damage popup` stops rendering damage done to enemies popups
+- [x] Disabling `Wave complete popup` stops the "Wave complete" text from appearing after a wave is defeated during 1x speed
 
 ## Shop System
 
@@ -125,28 +123,28 @@ The Shop contains the following towers:
 
 > Tester: Nojus
 >
-> Status: WIP
+> Status: PASS
 
 ### Currency Display
-- [ ] Current currency is displayed at the top-left corner of the screen
-- [ ] A coin icon is shown next to the currency amount
-- [ ] The starting currency is ``10 coins``
+- [x] Current currency is displayed at the top-left corner of the screen
+- [x] A coin icon is shown next to the currency amount
+- [x] The starting currency is ``10 coins``
 
 ### Earning Currency
-- [ ] The player earns coins by defeating enemies
+- [x] The player earns coins by defeating enemies
 
-#### Enemy Rewards
-- [ ] ``Normal (Villager)`` gives 5 coins
-- [ ] ``Weak (Pig) `` gives 10 coins
-- [ ] ``Strong (Tractor)`` gives 15 coins
-- [ ] ``Boss (Tractor)`` gives 2500 coins
+### Enemy Rewards
+- [x] ``Normal (Villager)`` gives 5 coins
+- [x] ``Weak (Pig) `` gives 10 coins
+- [x] ``Strong (Tractor)`` gives 15 coins
+- [x] ``Boss (Tractor)`` gives 2500 coins
 
 ### Selling Towers
-- [ ] Selling a tower refunds 70% of its original cost
+- [x] Selling a tower refunds 70% of its original cost
 - Refund values:
-  - [ ] ``Tower`` → 7 coins (70% of 10)
-  - [ ] ``Money Factory`` → 70 coins (70% of 100)
-  - [ ] ``Sniper Tower`` → 35 coins (70% of 50)
+  - [x] ``Tower`` → 7 coins (70% of 10)
+  - [x] ``Money Factory`` → 70 coins (70% of 100)
+  - [x] ``Sniper Tower`` → 35 coins (70% of 50)
 
 ## Pause Menu
 
@@ -249,38 +247,38 @@ The Shop contains the following towers:
 
 > Tester: Nojus
 >
-> Status: WIP
+> Status: PASS
 
 ### Lose Condition
-- [ ] The game is lost when player lives reach ``0``
-- [ ] The game does not continue after losing
+- [x] The game is lost when player lives reach ``0``
+- [x] The game does not continue after losing
 
 ### Pre-Game Over Behavior
-- [ ] All enemies are stopped
-- [ ] All projectiles are removed from the scene
+- [x] All enemies are stopped
+- [x] All projectiles are removed from the scene
 - The following UI elements are hidden:
-  - [ ] ``Shop``
-  - [ ] ``Tower Menu``
-  - [ ] ``Start`` button
-  - [ ] ``Auto Start`` button
-  - [ ] ``Speed Control`` button
-  - [ ] ``Settings`` button
+  - [x] ``Shop``
+  - [x] ``Tower Menu``
+  - [x] ``Start`` button
+  - [x] ``Auto Start`` button
+  - [x] ``Speed Control`` button
+  - [x] ``Settings`` button
 - Screen effects:
-  - [ ] Screen becomes ``50% transparent red`` within ``100 ms``
-  - [ ] Screen returns to normal within ``200 ms``
+  - [x] Screen becomes ``50% transparent red`` within ``100 ms``
+  - [x] Screen returns to normal within ``200 ms``
 
 ### Game Over Dialog Appearance
-- [ ] A ``500x300 px`` dialog appears on the screen
-- [ ] The dialog is centered on the screen
-- [ ] The dialog displays the text ``Game Over``
-- [ ] Font style is ``medieval``
-- [ ] Font color is ``red``
-- [ ] Text outline is ``black`` with ``4 px`` thickness
+- [x] A ``500x300 px`` dialog appears on the screen
+- [x] The dialog is centered on the screen
+- [x] The dialog displays the text ``Game Over``
+- [x] Font style is ``medieval``
+- [x] Font color is ``red``
+- [x] Text outline is ``black`` with ``4 px`` thickness
 
 ### Game Over Dialog Buttons
 - The dialog contains the following buttons:
-- [ ] ``Restart`` starts the game from the initial state (wave 1)
-- [ ] ``Menu`` returns the player to the main menu
+- [x] ``Restart`` starts the game from the initial state (wave 1)
+- [x] ``Menu`` returns the player to the main menu
 
 ## Auto Wave Button
 
@@ -356,22 +354,22 @@ The Shop contains the following towers:
 
 > Tester: Nojus
 >
-> Status: WIP
+> Status: PASS
 
 ### Wave Progression
-- [ ] The game starts at ``Wave 1``
-- [ ] The player progresses to the next wave after defeating all enemies in the current wave
+- [x] The game starts at ``Wave 1``
+- [x] The player progresses to the next wave after defeating all enemies in the current wave
 
 ### Wave Counter UI
-- [ ] A wave counter is displayed on the screen
-- [ ] The format is: ``current wave / total waves`` (e.g., ``1/20``)
+- [x] A wave counter is displayed on the screen
+- [x] The format is: ``current wave / total waves`` (e.g., ``1/20``)
 
 ### Total Waves
-- [ ] There are ``20 waves`` in total
-- [ ] Each wave becomes progressively more difficult
+- [x] There are ``20 waves`` in total
+- [x] Each wave becomes progressively more difficult
 
 ### Boss Trigger
-- [ ] After completing all ``20 waves``, a boss appears
+- [x] After completing all ``20 waves``, a boss appears
 
 ## Wave System
 
