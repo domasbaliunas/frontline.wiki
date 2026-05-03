@@ -102,3 +102,21 @@ The Shop contains the following towers:
 - [ ] Displays:
   - ``Tower: (name)``
   - ``Money/Minute: (money per minute)``
+
+## Hit Point counter
+
+> Tester:
+>
+> Status: WIP
+
+### Trigger Condition
+- [ ] Hit point loss counter is triggered each time an enemy reaches the end of the path
+- [ ] The player loses life when this happens
+
+### Visual Feedback
+- [ ] The screen flashes red when life is lost
+- [ ] The effect is clearly visible to indicate damage taken
+
+### Animation
+- [ ] A fast appearing and disappearing animation is used
+- [ ] Total animation duration is ``500 ms``
