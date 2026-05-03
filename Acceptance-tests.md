@@ -308,26 +308,26 @@ The Shop contains the following towers:
 
 > Tester: Dovydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Button Placement
-- [ ] The button is placed next to the ``Wave Start`` button
+- [x] The button is placed next to the ``Wave Start`` button
 
 ### Button Appearance
-- [ ] The button displays ``1x`` when in Off state
-- [ ] The button displays ``2x`` when in On state
+- [x] The button displays ``1x`` when in Off state
+- [x] The button displays ``2x`` when in On state
 
 ### Button States
-- [ ] The button has ``On/Off`` states
+- [x] The button has ``On/Off`` states
 - On State
-- [ ] The game speed is increased to ``2x``
-- [ ] The button has a subtle ``glow effect``
+- [x] The game speed is increased to ``2x``
+- [x] The button has a subtle ``glow effect``
 - Off State
-- [ ] The game runs at normal speed (``1x``)
-- [ ] The button has no glow effect
+- [x] The game runs at normal speed (``1x``)
+- [x] The button has no glow effect
 
 ### Functionality
-- [ ] Pressing the button toggles between ``1x`` and ``2x`` game speed
+- [x] Pressing the button toggles between ``1x`` and ``2x`` game speed
 
 ## Wave Start Button
 
