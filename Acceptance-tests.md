@@ -120,3 +120,30 @@ The Shop contains the following towers:
 ### Animation
 - [ ] A fast appearing and disappearing animation is used
 - [ ] Total animation duration is ``500 ms``
+
+## Currency System
+
+> Tester:
+>
+> Status: WIP
+
+### Currency Display
+- [ ] Current currency is displayed at the top-left corner of the screen
+- [ ] A coin icon is shown next to the currency amount
+- [ ] The starting currency is ``10 coins``
+
+### Earning Currency
+- [ ] The player earns coins by defeating enemies
+
+#### Enemy Rewards
+- [ ] ``Normal (Villager)`` gives 5 coins
+- [ ] ``Weak (Pig) `` gives 10 coins
+- [ ] ``Strong (Tractor)`` gives 15 coins
+- [ ] ``Boss (Tractor)`` gives 2500 coins
+
+### Selling Towers
+- [ ] Selling a tower refunds 70% of its original cost
+- [ ] Refund values:
+  - [ ] ``Tower`` → 7 coins (70% of 10)
+  - [ ] ``Money Factory`` → 70 coins (70% of 100)
+  - [ ] ``Sniper Tower`` → 35 coins (70% of 50)
