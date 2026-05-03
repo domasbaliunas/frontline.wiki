@@ -143,7 +143,7 @@ The Shop contains the following towers:
 
 ### Selling Towers
 - [ ] Selling a tower refunds 70% of its original cost
-- [ ] Refund values:
+- Refund values:
   - [ ] ``Tower`` → 7 coins (70% of 10)
   - [ ] ``Money Factory`` → 70 coins (70% of 100)
   - [ ] ``Sniper Tower`` → 35 coins (70% of 50)
