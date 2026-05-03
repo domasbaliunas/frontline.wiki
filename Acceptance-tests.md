@@ -281,3 +281,136 @@ The Shop contains the following towers:
 - The dialog contains the following buttons:
 - [ ] ``Restart`` starts the game from the initial state (wave 1)
 - [ ] ``Menu`` returns the player to the main menu
+
+## Auto Wave Button
+
+> Tester:
+>
+> Status: WIP
+
+### Button Appearance
+- [ ] The ``Auto Wave`` button is located at the bottom-left corner of the screen
+- [ ] The button is ``yellow``
+- [ ] The button is the same size as the ``Wave Start`` button
+- [ ] The button contains a ``lightning icon``
+
+### Button States
+- [ ] The button has ``On/Off`` states
+- On State:
+- [ ] The button has a subtle ``glow effect``
+- [ ] The glow visually distinguishes it from the Off state
+- Off State:
+- [ ] The button has no glow effect
+
+### Functionality
+- [ ] When ``On``, enemy waves start automatically without player input
+- [ ] The player does not need to press the ``Wave Start`` button
+
+## 2x Speed Button
+
+> Tester:
+>
+> Status: WIP
+
+### Button Placement
+- [ ] The button is placed next to the ``Wave Start`` button
+
+### Button Appearance
+- [ ] The button displays ``1x`` when in Off state
+- [ ] The button displays ``2x`` when in On state
+
+### Button States
+- [ ] The button has ``On/Off`` states
+- On State
+- [ ] The game speed is increased to ``2x``
+- [ ] The button has a subtle ``glow effect``
+- Off State
+- [ ] The game runs at normal speed (``1x``)
+- [ ] The button has no glow effect
+
+### Functionality
+- [ ] Pressing the button toggles between ``1x`` and ``2x`` game speed
+
+## Wave Start Button
+
+> Tester:
+>
+> Status: WIP
+
+### Button Appearance
+- [ ] A ``green`` ``Wave Start`` button is displayed on the screen
+- [ ] The button contains a ``play icon``
+
+### Game Start Behavior
+- [ ] The game does not start until the player presses the ``Wave Start`` button
+
+### During Wave
+- [ ] Once a wave has started, the button cannot be pressed again during the wave
+- [ ] The button is disabled while a wave is active
+
+### Between Waves
+- [ ] After a wave is completed, the game does not continue automatically
+- [ ] The player must press the ``Wave Start`` button again, or the ``Auto Wave`` button to begin the next wave
+
+## Wave System
+
+> Tester:
+>
+> Status: WIP
+
+### Wave Progression
+- [ ] The game starts at ``Wave 1``
+- [ ] The player progresses to the next wave after defeating all enemies in the current wave
+
+### Wave Counter UI
+- [ ] A wave counter is displayed on the screen
+- [ ] The format is: ``current wave / total waves`` (e.g., ``1/20``)
+
+### Total Waves
+- [ ] There are ``20 waves`` in total
+- [ ] Each wave becomes progressively more difficult
+
+### Boss Trigger
+- [ ] After completing all ``20 waves``, a boss appears
+
+## Wave System
+
+> Tester:
+>
+> Status: WIP
+
+### Wave Progression
+- [ ] The game starts at ``Wave 1``
+- [ ] The player progresses to the next wave after defeating all enemies in the current wave
+
+### Wave Counter UI
+- [ ] A wave counter is displayed on the screen
+- [ ] The format is: ``current wave / total waves`` (e.g., ``1/20``)
+
+### Total Waves
+- [ ] There are ``20 waves`` in total
+- [ ] Each wave becomes progressively more difficult
+
+### Boss Trigger
+- [ ] After completing all ``20 waves``, a boss appears
+
+### Wave Progress Bar
+- [ ] A progress bar is displayed during the entire wave
+
+### Progress Calculation
+- [ ] Progress is calculated based on the total health of all enemies in the wave (not enemy count)
+- [ ] The progress bar updates when enemies take damage
+- [ ] When all enemies reach ``0`` health, the progress bar shows ``100%``
+
+### Behavior Between Waves
+- After a wave ends, if the next wave is not started immediately:
+  - [ ] The progress bar remains visible for ``2 seconds``
+  - [ ] After that, it is hidden
+- [ ] When a new wave starts, the progress bar is recalculated from the beginning
+
+### Constraints
+- [ ] The progress bar never exceeds ``100%``
+- [ ] The progress bar never goes below ``0%``
+
+### Visuals
+- [ ] The progress bar background color is ``green``
