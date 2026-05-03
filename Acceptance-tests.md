@@ -147,3 +147,29 @@ The Shop contains the following towers:
   - [ ] ``Tower`` → 7 coins (70% of 10)
   - [ ] ``Money Factory`` → 70 coins (70% of 100)
   - [ ] ``Sniper Tower`` → 35 coins (70% of 50)
+
+## Pause Menu
+
+> Tester:
+>
+> Status: WIP
+
+### Activation
+- [ ] Pressing ``Esc`` pauses the game
+- [ ] Clicking the gear icon in the top-right corner pauses the game
+
+### Pause Behavior
+- [ ] Enemy movement is stopped
+- [ ] Tower shooting is stopped
+- [ ] All game sounds are paused
+- [ ] Background music is paused
+
+### Closing the Pause Menu
+- [ ] Pressing ``Esc`` closes the pause menu
+- [ ] Clicking ``Resume`` closes the pause menu
+
+### Menu Options
+- The pause menu contains the following buttons:
+- [ ] ``Resume`` continues the game from the paused state
+- [ ] ``Restart`` restarts the level from the beginning
+- [ ] ``Main Menu`` returns the player to the main menu
