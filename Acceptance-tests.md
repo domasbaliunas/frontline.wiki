@@ -173,3 +173,111 @@ The Shop contains the following towers:
 - [ ] ``Resume`` continues the game from the paused state
 - [ ] ``Restart`` restarts the level from the beginning
 - [ ] ``Main Menu`` returns the player to the main menu
+
+## Boss System
+
+> Tester:
+>
+> Status: WIP
+
+### Spawn Conditions
+- [ ] The boss appears after all 20 waves are successfully completed
+
+### Boss Stats and Behavior
+- [ ] The boss has ``50,000`` health points
+- [ ] The boss moves slowly across the map
+- [ ] The boss completes the entire path in ``3 minutes``
+- [ ] When the boss health reaches ``0``, it dies and is removed from the map
+
+### Rewards
+- [ ] Defeating the boss grants the player ``2500 coins``
+
+### Boss Health UI
+- [ ] A ``progress bar`` style health bar is displayed
+- [ ] The health bar is positioned at the top of the screen
+- [ ] The remaining health is shown as a percentage
+- [ ] The remaining health is also displayed as a numeric value
+- [ ] The health bar color is red
+- [ ] The health bar disappears when the boss is defeated
+
+### Boss Death Conditions
+- [ ] The boss is considered defeated when its health reaches ``0``
+
+### Death Animation
+- [ ] A skull animation appears at the boss death location
+- [ ] The animation appears within ``70 ms`` after the boss dies
+- [ ] The skull animation is visible for ``2.5 seconds``
+- [ ] After the duration, the animation disappears within ``50 ms``
+- [ ] The skull sprite is ``25% larger`` than the boss sprite (width and height)
+- [ ] The animation only appears at the exact boss death location
+- [ ] The animation is triggered only when the boss is defeated
+
+## Victory Screen
+
+> Tester:
+>
+> Status: WIP
+
+### Win and Lose Conditions
+- [ ] The player wins the game when the boss is defeated
+- [ ] The player loses the game when their lives reach ``0``
+
+### Game State on Victory
+- [ ] All projectiles are removed from the scene
+- [ ] The following UI elements are removed:
+  - [ ] ``Game Start`` / ``Auto Start`` buttons and their labels
+  - [ ] ``Settings Menu`` button
+  - [ ] ``Shop`` button
+- [ ] If the tower menu is open, it is closed
+
+### Victory Screen Appearance
+- [ ] The victory screen appears in the center of the screen
+- [ ] The text ``Victory!`` is displayed
+- [ ] Font style is ``medieval``
+- [ ] Font color is ``yellow`` with a ``black outline``
+
+### Visual Effects
+- [ ] Confetti is emitted from both the left and right sides of the screen
+- [ ] Confetti falls downward
+- [ ] Confetti is removed from the scene when it leaves the visible screen area
+
+### Menu Navigation
+- [ ] The victory screen contains a ``Menu`` button
+- [ ] Clicking ``Menu`` returns the player to the main menu
+
+## Game Over Screen
+
+> Tester:
+>
+> Status: WIP
+
+### Lose Condition
+- [ ] The game is lost when player lives reach ``0``
+- [ ] The game does not continue after losing
+
+### Pre-Game Over Behavior
+- [ ] All enemies are stopped
+- [ ] All projectiles are removed from the scene
+- The following UI elements are hidden:
+  - [ ] ``Shop``
+  - [ ] ``Tower Menu``
+  - [ ] ``Start`` button
+  - [ ] ``Auto Start`` button
+  - [ ] ``Speed Control`` button
+  - [ ] ``Settings`` button
+- Screen effects:
+  - [ ] Screen becomes ``50% transparent red`` within ``100 ms``
+  - [ ] Screen returns to normal within ``200 ms``
+
+### Game Over Dialog Appearance
+- [ ] A ``500x300 px`` dialog appears on the screen
+- [ ] The dialog is centered on the screen
+- [ ] The dialog displays the text ``Game Over``
+- [ ] Font style is ``medieval``
+- [ ] Font color is ``red``
+- [ ] Text outline is ``black`` with ``4 px`` thickness
+
+### Game Over Dialog Buttons
+- The dialog contains the following buttons:
+- [ ] ``Restart`` starts the game from the initial state (wave 1)
+- [ ] ``Menu`` returns the player to the main menu
