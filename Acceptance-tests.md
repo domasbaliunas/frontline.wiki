@@ -338,19 +338,19 @@ The Shop contains the following towers:
 > Status: WIP
 
 ### Button Appearance
-- [ ] A ``green`` ``Wave Start`` button is displayed on the screen
-- [ ] The button contains a ``play icon``
+- [x] A ``green`` ``Wave Start`` button is displayed on the screen
+- [x] The button contains a ``play icon``
 
 ### Game Start Behavior
-- [ ] The game does not start until the player presses the ``Wave Start`` button
+- [x] The game does not start until the player presses the ``Wave Start`` button
 
 ### During Wave
-- [ ] Once a wave has started, the button cannot be pressed again during the wave
-- [ ] The button is disabled while a wave is active
+- [x] Once a wave has started, the button cannot be pressed again during the wave
+- [x] The button is disabled while a wave is active
 
 ### Between Waves
-- [ ] After a wave is completed, the game does not continue automatically
-- [ ] The player must press the ``Wave Start`` button again, or the ``Auto Wave`` button to begin the next wave
+- [x] After a wave is completed, the game does not continue automatically
+- [x] The player must press the ``Wave Start`` button again, or the ``Auto Wave`` button to begin the next wave
 
 ## Wave System
 
