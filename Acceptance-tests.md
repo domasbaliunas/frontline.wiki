@@ -44,7 +44,7 @@ Each category:
 
 > Tester: Tautvydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Opening and Closing the Shop
 - [x] A Shop button is displayed on the right middle side of the screen
@@ -151,27 +151,27 @@ The Shop contains the following towers:
 
 > Tester: Tautvydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Activation
-- [ ] Pressing ``Esc`` pauses the game
-- [ ] Clicking the gear icon in the top-right corner pauses the game
+- [x] Pressing ``Esc`` pauses the game
+- [x] Clicking the gear icon in the top-right corner pauses the game
 
 ### Pause Behavior
-- [ ] Enemy movement is stopped
-- [ ] Tower shooting is stopped
-- [ ] All game sounds are paused
-- [ ] Background music is paused
+- [x] Enemy movement is stopped
+- [x] Tower shooting is stopped
+- [x] All game sounds are paused
+- [x] Background music is paused
 
 ### Closing the Pause Menu
-- [ ] Pressing ``Esc`` closes the pause menu
-- [ ] Clicking ``Resume`` closes the pause menu
+- [x] Pressing ``Esc`` closes the pause menu
+- [x] Clicking ``Resume`` closes the pause menu
 
 ### Menu Options
 - The pause menu contains the following buttons:
-- [ ] ``Resume`` continues the game from the paused state
-- [ ] ``Restart`` restarts the level from the beginning
-- [ ] ``Main Menu`` returns the player to the main menu
+- [x] ``Resume`` continues the game from the paused state
+- [x] ``Restart`` restarts the level from the beginning
+- [x] ``Main Menu`` returns the player to the main menu
 
 ## Boss System
 
@@ -282,25 +282,25 @@ The Shop contains the following towers:
 
 > Tester: Tautvydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Button Appearance
-- [ ] The ``Auto Wave`` button is located at the bottom-left corner of the screen
-- [ ] The button is ``yellow``
-- [ ] The button is the same size as the ``Wave Start`` button
-- [ ] The button contains a ``lightning icon``
+- [x] The ``Auto Wave`` button is located at the bottom-left corner of the screen
+- [x] The button is ``yellow``
+- [x] The button is the same size as the ``Wave Start`` button
+- [x] The button contains a ``lightning icon``
 
 ### Button States
-- [ ] The button has ``On/Off`` states
+- [x] The button has ``On/Off`` states
 - On State:
-- [ ] The button has a subtle ``glow effect``
-- [ ] The glow visually distinguishes it from the Off state
+- [x] The button has a subtle ``glow effect``
+- [x] The glow visually distinguishes it from the Off state
 - Off State:
-- [ ] The button has no glow effect
+- [x] The button has no glow effect
 
 ### Functionality
-- [ ] When ``On``, enemy waves start automatically without player input
-- [ ] The player does not need to press the ``Wave Start`` button
+- [x] When ``On``, enemy waves start automatically without player input
+- [x] The player does not need to press the ``Wave Start`` button
 
 ## 2x Speed Button
 
@@ -373,40 +373,40 @@ The Shop contains the following towers:
 
 > Tester: Tautvydas
 >
-> Status: WIP
+> Status: PASS
 
 ### Wave Progression
-- [ ] The game starts at ``Wave 1``
-- [ ] The player progresses to the next wave after defeating all enemies in the current wave
+- [x] The game starts at ``Wave 1``
+- [x] The player progresses to the next wave after defeating all enemies in the current wave
 
 ### Wave Counter UI
-- [ ] A wave counter is displayed on the screen
-- [ ] The format is: ``current wave / total waves`` (e.g., ``1/20``)
+- [x] A wave counter is displayed on the screen
+- [x] The format is: ``current wave / total waves`` (e.g., ``1/20``)
 
 ### Total Waves
-- [ ] There are ``20 waves`` in total
-- [ ] Each wave becomes progressively more difficult
+- [x] There are ``20 waves`` in total
+- [x] Each wave becomes progressively more difficult
 
 ### Boss Trigger
-- [ ] After completing all ``20 waves``, a boss appears
+- [x] After completing all ``20 waves``, a boss appears
 
 ### Wave Progress Bar
-- [ ] A progress bar is displayed during the entire wave
+- [x] A progress bar is displayed during the entire wave
 
 ### Progress Calculation
-- [ ] Progress is calculated based on the total health of all enemies in the wave (not enemy count)
-- [ ] The progress bar updates when enemies take damage
-- [ ] When all enemies reach ``0`` health, the progress bar shows ``100%``
+- [x] Progress is calculated based on the total health of all enemies in the wave (not enemy count)
+- [x] The progress bar updates when enemies take damage
+- [x] When all enemies reach ``0`` health, the progress bar shows ``100%``
 
 ### Behavior Between Waves
 - After a wave ends, if the next wave is not started immediately:
-  - [ ] The progress bar remains visible for ``2 seconds``
-  - [ ] After that, it is hidden
-- [ ] When a new wave starts, the progress bar is recalculated from the beginning
+  - [x] The progress bar remains visible for ``2 seconds``
+  - [x] After that, it is hidden
+- [x] When a new wave starts, the progress bar is recalculated from the beginning
 
 ### Constraints
-- [ ] The progress bar never exceeds ``100%``
-- [ ] The progress bar never goes below ``0%``
+- [x] The progress bar never exceeds ``100%``
+- [x] The progress bar never goes below ``0%``
 
 ### Visuals
-- [ ] The progress bar background color is ``green``
+- [x] The progress bar background color is ``green``
