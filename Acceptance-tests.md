@@ -47,32 +47,32 @@ Each category:
 > Status: WIP
 
 ### Opening and Closing the Shop
-- [ ] A Shop button is displayed on the right middle side of the screen
-- [ ] Clicking the button opens a popup menu on the right side
-- [ ] When the Shop is open, it can be closed using the inverted arrow button
+- [x] A Shop button is displayed on the right middle side of the screen
+- [x] Clicking the button opens a popup menu on the right side
+- [x] When the Shop is open, it can be closed using the inverted arrow button
 
 ### Available Towers
 The Shop contains the following towers:
-- [ ] ``Tower``
-- [ ] ``Money Factory``
-- [ ] ``Sniper Tower``
+- [x] ``Tower``
+- [x] ``Money Factory``
+- [x] ``Sniper Tower``
 
 ### Purchasing Rules
-- [ ] A tower can only be purchased if the player has enough money
+- [x] A tower can only be purchased if the player has enough money
 - If the player has sufficient funds:
-  - [ ] The tower is selectable
-  - [ ] The purchase can be completed
+  - [x] The tower is selectable
+  - [x] The purchase can be completed
 - If the player does not have enough money:
-  - [ ] The tower option is disabled (unselectable)
-  - [ ] The player cannot purchase it
+  - [x] The tower option is disabled (unselectable)
+  - [x] The player cannot purchase it
 
 ### Economy Behavior
 - Purchasing a tower ``reduces the player’s money`` by the tower’s price
 
 ### Tower Pricing
-- [ ] The ``Tower`` costs 10 coins
-- [ ] The ``Money Factory`` costs 100 coins
-- [ ] The ``Sniper Tower`` costs 50 coins
+- [x] The ``Tower`` costs 10 coins
+- [x] The ``Money Factory`` costs 100 coins
+- [x] The ``Sniper Tower`` costs 50 coins
 
 ## Tower Selection Popup Menu
 
