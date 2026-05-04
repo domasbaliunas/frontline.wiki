@@ -119,6 +119,12 @@ The Shop contains the following towers:
 - [ ] A fast appearing and disappearing animation is used
 - [ ] Total animation duration is ``500 ms``
 
+### Damage by enemy type
+- [ ] Standard enemy takes away 1 HP when the enemy reaches the end of the path
+- [ ] Weak enemy takes away 2 HP when the enemy reaches the end of the path
+- [ ] Strong enemy takes away 5 HP when the enemy reaches the end of the path
+- [ ] Boss enemy takes away all HP when the enemy reaches the end of the path
+
 ## Currency System
 
 > Tester: Nojus
