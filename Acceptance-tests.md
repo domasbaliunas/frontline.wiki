@@ -137,7 +137,6 @@ The Shop contains the following towers:
 - [x] ``Normal (Villager)`` gives 5 coins
 - [x] ``Weak (Pig) `` gives 10 coins
 - [x] ``Strong (Tractor)`` gives 15 coins
-- [x] ``Boss (Tractor)`` gives 2500 coins
 
 ### Selling Towers
 - [x] Selling a tower refunds 70% of its original cost
@@ -186,9 +185,6 @@ The Shop contains the following towers:
 - [x] The boss moves slowly across the map
 - [ ] The boss completes the entire path in ``3 minutes``
 - [x] When the boss health reaches ``0``, it dies and is removed from the map
-
-### Rewards
-- [ ] Defeating the boss grants the player ``2500 coins``
 
 ### Boss Health UI
 - [x] A ``progress bar`` style health bar is displayed
