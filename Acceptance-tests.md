@@ -175,7 +175,7 @@ The Shop contains the following towers:
 
 > Tester: Dovydas
 >
-> Status: WIP
+> Status: FAIL
 
 ### Spawn Conditions
 - [x] The boss appears after all 20 waves are successfully completed
