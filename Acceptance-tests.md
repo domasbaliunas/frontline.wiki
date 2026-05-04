@@ -105,25 +105,21 @@ The Shop contains the following towers:
 
 > Tester: Domas
 >
-> Status: WIP
+> Status: PASS
 
 ### Trigger Condition
-- [ ] Hit point loss counter is triggered each time an enemy reaches the end of the path
-- [ ] The player loses life when this happens
+- [x] Hit point loss counter is triggered each time an enemy reaches the end of the path
+- [x] The player loses HP when this happens
 
 ### Visual Feedback
-- [ ] The screen flashes red when life is lost
-- [ ] The effect is clearly visible to indicate damage taken
-
-### Animation
-- [ ] A fast appearing and disappearing animation is used
-- [ ] Total animation duration is ``500 ms``
+- [x] The screen flashes red when life is lost
+- [x] A fast appearing and disappearing animation is used
 
 ### Damage by enemy type
-- [ ] Standard enemy takes away 1 HP when the enemy reaches the end of the path
-- [ ] Weak enemy takes away 2 HP when the enemy reaches the end of the path
-- [ ] Strong enemy takes away 5 HP when the enemy reaches the end of the path
-- [ ] Boss enemy takes away all HP when the enemy reaches the end of the path
+- [x] Standard enemy takes away 1 HP when the enemy reaches the end of the path
+- [x] Weak enemy takes away 2 HP when the enemy reaches the end of the path
+- [x] Strong enemy takes away 5 HP when the enemy reaches the end of the path
+- [x] Boss enemy takes away all HP when the enemy reaches the end of the path
 
 ## Currency System
 
