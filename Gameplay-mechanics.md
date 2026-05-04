@@ -23,7 +23,7 @@ This section describes all the towers and enemy types in the game.
 | **Normal (Villager)** | 100 | 75 | 5 |
 | **Strong (Tractor)** | 400 | 40 | 15 |
 | **Weak (Pig)** | 30 | 140 | 10 |
-| **Boss (Tractor)** | 50 000 | 10 | 2 500 |
+| **Boss (Tractor)** | 50 000 | 10 | - |
 
 * **Normal (Villager):** A balanced enemy with no specific traits.
 * **Strong (Tractor):** A "Tank". It has high health, so high-damage (DPS) towers are needed to defeat it, but it moves slowly.
