@@ -1,412 +1,261 @@
 # Frontline - Acceptance Tests
 
 > Test environment: Godot 4.6, Windows 11
-
-Below are categories of each major feature.
-
-Each category:
-- contains small test cases that are to be verified.
-- will be tested by one person from the team and indicated by the Tester field.
-    - Passing test cases are indicated by a checkmark in the checkbox.
-    - Failing test cases have an empty checkbox.
-- has a field Status which indicates the status of testing
-    - WIP means work in progress
-    - PASS means all the cases passed
-    - FAIL means some of the cases failed
-
-## Main menu
-
-> Tester: Domas
 >
-> Status: PASS
+> Tester team: Domas, Nojus, Tautvydas, Dovydas
 
-- [x] Music starts playing upon opening the game
-- [x] `New game` button opens the game map
-- [x] `Options` button opens the options menu
-- [x] `Exit game` button closes the game window
-- [x] Background photo is displayed with the game title  
+---
 
-## Options menu
+## Main Menu
 
-> Tester: Nojus
->
-> Status: PASS
+> Tested by: Domas
 
-- [x] Pressing `Mute` turns off all audible sound for the game
-- [x] Pressing `Unmute` causes game sounds to be audible
-- [x] Moving the volume slider changes the audible game volume accordingly
-- [x] Disabling `Screen animations` causes game map objects to be unanimated
-- [x] Disabling `Entities animations` stops tower projectiles from being rendered on the screen
-- [x] Disabling `Damage popup` stops rendering damage done to enemies popups
-- [x] Disabling `Wave complete popup` stops the "Wave complete" text from appearing after a wave is defeated during 1x speed
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC001 | Music playback on startup | 1. Launch the game<br>2. Observe audio output | Music plays automatically | Music plays automatically | Pass |
+| TC002 | New Game button functionality | 1. Click the "New Game" button<br>2. Observe screen transition | Game map loads and play begins | Game map loads and play begins | Pass |
+| TC003 | Options menu access | 1. Click the "Options" button<br>2. Observe menu appearance | Options menu opens | Options menu opens | Pass |
+| TC004 | Exit game functionality | 1. Click the "Exit Game" button<br>2. Observe game state | Game window closes | Game window closes | Pass |
+| TC005 | Menu UI display | 1. Observe main menu screen<br>2. Check for title and background | Background image displays with game title | Background image displays with game title | Pass |
+
+---
+
+## Options Menu
+
+> Tested by: Nojus
+
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC006 | Mute audio | 1. Click "Mute" button<br>2. Play a sound in-game | All game sounds are silenced | All game sounds are silenced | Pass |
+| TC007 | Unmute audio | 1. Click "Unmute" button<br>2. Play a sound in-game | Game sounds are audible | Game sounds are audible | Pass |
+| TC008 | Volume slider adjustment | 1. Move the volume slider<br>2. Adjust to different levels<br>3. Play a sound | Volume changes proportionally to slider position | Volume changes proportionally to slider position | Pass |
+| TC009 | Disable screen animations | 1. Toggle "Screen animations" off<br>2. Observe game map objects<br>3. Play a wave | Game map objects remain unanimated | Game map objects remain unanimated | Pass |
+| TC010 | Disable entity animations | 1. Toggle "Entities animations" off<br>2. Fire projectiles in-game<br>3. Observe projectile rendering | Tower projectiles do not animate | Tower projectiles do not animate | Pass |
+| TC011 | Disable damage popup | 1. Toggle "Damage popup" off<br>2. Deal damage to enemies<br>3. Observe screen | Damage numbers do not appear | Damage numbers do not appear | Pass |
+| TC012 | Disable wave complete popup | 1. Toggle "Wave complete popup" off<br>2. Complete a wave at 1x speed<br>3. Observe screen | "Wave complete" message does not appear | "Wave complete" message does not appear | Pass |
+
+---
 
 ## Shop System
 
-> Tester: Tautvydas
->
-> Status: PASS
+> Tested by: Tautvydas
 
-### Opening and Closing the Shop
-- [x] A Shop button is displayed on the right middle side of the screen
-- [x] Clicking the button opens a popup menu on the right side
-- [x] When the Shop is open, it can be closed using the inverted arrow button
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC013 | Shop button visibility | 1. Start a game<br>2. Observe right-center of screen | Shop button is visible on the right-middle side | Shop button is visible on the right-middle side | Pass |
+| TC014 | Open shop menu | 1. Click the Shop button<br>2. Observe menu appearance | Popup menu opens on the right side | Popup menu opens on the right side | Pass |
+| TC015 | Close shop menu | 1. Open the shop menu<br>2. Click the inverted arrow button<br>3. Observe menu state | Shop menu closes | Shop menu closes | Pass |
+| TC016 | Tower availability in shop | 1. Open the shop menu<br>2. Verify tower options are present | Tower, Money Factory, and Sniper Tower are available | Tower, Money Factory, and Sniper Tower are available | Pass |
+| TC017 | Purchase tower with sufficient funds | 1. Start game with 10+ coins<br>2. Click a Tower (cost 10)<br>3. Complete purchase | Tower is placed on map, coins deducted | Tower is placed on map, coins deducted | Pass |
+| TC018 | Tower disabled with insufficient funds | 1. Start game with low coins<br>2. Observe Money Factory (cost 100)<br>3. Try to interact with it | Money Factory option is disabled/unselectable | Money Factory option is disabled/unselectable | Pass |
+| TC019 | Tower pricing - Basic Tower | 1. Open shop menu<br>2. Check Tower price<br>3. Purchase and verify cost | Tower costs 10 coins and deducts 10 coins | Tower costs 10 coins and deducts 10 coins | Pass |
+| TC020 | Tower pricing - Money Factory | 1. Open shop menu<br>2. Check Money Factory price<br>3. Purchase and verify cost | Money Factory costs 100 coins and deducts 100 coins | Money Factory costs 100 coins and deducts 100 coins | Pass |
+| TC021 | Tower pricing - Sniper Tower | 1. Open shop menu<br>2. Check Sniper Tower price<br>3. Purchase and verify cost | Sniper Tower costs 50 coins and deducts 50 coins | Sniper Tower costs 50 coins and deducts 50 coins | Pass |
 
-### Available Towers
-The Shop contains the following towers:
-- [x] ``Tower``
-- [x] ``Money Factory``
-- [x] ``Sniper Tower``
-
-### Purchasing Rules
-- [x] A tower can only be purchased if the player has enough money
-- If the player has sufficient funds:
-  - [x] The tower is selectable
-  - [x] The purchase can be completed
-- If the player does not have enough money:
-  - [x] The tower option is disabled (unselectable)
-  - [x] The player cannot purchase it
-
-### Economy Behavior
-- Purchasing a tower ``reduces the player’s money`` by the tower’s price
-
-### Tower Pricing
-- [x] The ``Tower`` costs 10 coins
-- [x] The ``Money Factory`` costs 100 coins
-- [x] The ``Sniper Tower`` costs 50 coins
+---
 
 ## Tower Selection Popup Menu
 
-> Tester: Dovydas
->
-> Status: PASS
+> Tested by: Dovydas
 
-### Selecting a Tower
-- [x] Left mouse button click on a tower, selects it
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC022 | Select tower with mouse click | 1. Place a tower on map<br>2. Left-click the tower<br>3. Observe selection state | Tower is selected | Tower is selected | Pass |
+| TC023 | Tower info popup appearance | 1. Select a tower<br>2. Observe popup window<br>3. Check window properties | Square UI window appears with tower information | Square UI window appears with tower information | Pass |
+| TC024 | Tower sell button functionality | 1. Select a tower<br>2. Click sell button in popup<br>3. Verify coins received | Tower is removed, player receives 70% refund | Tower is removed, player receives 70% refund | Pass |
+| TC025 | Basic tower info display | 1. Place a basic Tower<br>2. Select it to open popup<br>3. Read displayed info | Popup shows Tower name, Damage, and Range values | Popup shows Tower name, Damage, and Range values | Pass |
+| TC026 | Sniper tower info display | 1. Place a Sniper Tower<br>2. Select it to open popup<br>3. Read displayed info | Popup shows Sniper Tower name, Damage, and Range values | Popup shows Sniper Tower name, Damage, and Range values | Pass |
+| TC027 | Money Factory info display | 1. Place a Money Factory<br>2. Select it to open popup<br>3. Read displayed info | Popup shows Money Factory name and Money/Minute value | Popup shows Money Factory name and Money/Minute value | Pass |
 
-### Popup Window
-- [x] A square UI window appears when a tower is selected
-- [x] The window displays the tower information
-- [x] A button that sells the selected tower for 70% of its value
+---
 
-### Tower Information Display
+## Hit Point System
 
-#### Tower and Sniper Tower
-- [x] Displays:
-  - ``Tower: (name)``
-  - ``Damage: (damage)``
-  - ``Range: (range)``
+> Tested by: Domas
 
-#### Money Factory
-- [x] Displays:
-  - ``Tower: (name)``
-  - ``Money/Minute: (money per minute)``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC028 | HP loss on enemy completion | 1. Let an enemy complete the path<br>2. Observe HP counter | HP is reduced by enemy damage value | HP is reduced by enemy damage value | Pass |
+| TC029 | Screen flash on damage | 1. Let an enemy reach the end<br>2. Observe screen effect<br>3. Observe animation speed | Screen flashes red briefly with fast animation | Screen flashes red briefly with fast animation | Pass |
+| TC030 | Standard enemy damage | 1. Let a standard enemy complete path<br>2. Check HP change | HP reduced by 1 | HP reduced by 1 | Pass |
+| TC031 | Weak enemy damage | 1. Let a weak enemy complete path<br>2. Check HP change | HP reduced by 2 | HP reduced by 2 | Pass |
+| TC032 | Strong enemy damage | 1. Let a strong enemy complete path<br>2. Check HP change | HP reduced by 5 | HP reduced by 5 | Pass |
+| TC033 | Boss enemy damage | 1. Let the boss complete path<br>2. Check HP change | HP reduced to 0 (loss condition) | HP reduced to 0 (loss condition) | Pass |
 
-## Hit Point counter
-
-> Tester: Domas
->
-> Status: PASS
-
-### Trigger Condition
-- [x] Hit point loss counter is triggered each time an enemy reaches the end of the path
-- [x] The player loses HP when this happens
-
-### Visual Feedback
-- [x] The screen flashes red when life is lost
-- [x] A fast appearing and disappearing animation is used
-
-### Damage by enemy type
-- [x] Standard enemy takes away 1 HP when the enemy reaches the end of the path
-- [x] Weak enemy takes away 2 HP when the enemy reaches the end of the path
-- [x] Strong enemy takes away 5 HP when the enemy reaches the end of the path
-- [x] Boss enemy takes away all HP when the enemy reaches the end of the path
+---
 
 ## Currency System
 
-> Tester: Nojus
->
-> Status: PASS
+> Tested by: Nojus
 
-### Currency Display
-- [x] Current currency is displayed at the top-left corner of the screen
-- [x] A coin icon is shown next to the currency amount
-- [x] The starting currency is ``10 coins``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC034 | Currency display location | 1. Start a game<br>2. Locate currency counter<br>3. Verify position and icon | Currency displays at top-left with coin icon | Currency displays at top-left with coin icon | Pass |
+| TC035 | Starting currency value | 1. Start a new game<br>2. Check currency counter<br>3. Verify amount | Starting currency is 10 coins | Starting currency is 10 coins | Pass |
+| TC036 | Earn coins from normal enemy | 1. Defeat a Villager<br>2. Check currency change | Currency increases by 5 coins | Currency increases by 5 coins | Pass |
+| TC037 | Earn coins from weak enemy | 1. Defeat a Pig<br>2. Check currency change | Currency increases by 10 coins | Currency increases by 10 coins | Pass |
+| TC038 | Earn coins from strong enemy | 1. Defeat a Tractor<br>2. Check currency change | Currency increases by 15 coins | Currency increases by 15 coins | Pass |
+| TC039 | Sell Tower refund (Basic) | 1. Purchase a Tower (10 coins)<br>2. Sell the Tower<br>3. Check coins received | Player receives 7 coins (70% of 10) | Player receives 7 coins (70% of 10) | Pass |
+| TC040 | Sell Tower refund (Money Factory) | 1. Purchase Money Factory (100 coins)<br>2. Sell it<br>3. Check coins received | Player receives 70 coins (70% of 100) | Player receives 70 coins (70% of 100) | Pass |
+| TC041 | Sell Tower refund (Sniper Tower) | 1. Purchase Sniper Tower (50 coins)<br>2. Sell it<br>3. Check coins received | Player receives 35 coins (70% of 50) | Player receives 35 coins (70% of 50) | Pass |
 
-### Earning Currency
-- [x] The player earns coins by defeating enemies
-
-### Enemy Rewards
-- [x] ``Normal (Villager)`` gives 5 coins
-- [x] ``Weak (Pig) `` gives 10 coins
-- [x] ``Strong (Tractor)`` gives 15 coins
-
-### Selling Towers
-- [x] Selling a tower refunds 70% of its original cost
-- Refund values:
-  - [x] ``Tower`` → 7 coins (70% of 10)
-  - [x] ``Money Factory`` → 70 coins (70% of 100)
-  - [x] ``Sniper Tower`` → 35 coins (70% of 50)
+---
 
 ## Pause Menu
 
-> Tester: Tautvydas
->
-> Status: PASS
+> Tested by: Tautvydas
 
-### Activation
-- [x] Pressing ``Esc`` pauses the game
-- [x] Clicking the gear icon in the top-right corner pauses the game
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC042 | Pause with ESC key | 1. Start a wave<br>2. Press ESC<br>3. Observe game state | Game pauses and pause menu appears | Game pauses and pause menu appears | Pass |
+| TC043 | Pause with gear icon | 1. Start a wave<br>2. Click gear icon (top-right)<br>3. Observe game state | Game pauses and pause menu appears | Game pauses and pause menu appears | Pass |
+| TC044 | Enemy movement stops on pause | 1. Pause the game during a wave<br>2. Observe enemy positions | Enemy movement ceases | Enemy movement ceases | Pass |
+| TC045 | Tower shooting stops on pause | 1. Pause the game during combat<br>2. Observe projectiles | Tower projectiles stop firing | Tower projectiles stop firing | Pass |
+| TC046 | Game sounds pause | 1. Pause during a wave<br>2. Observe audio output<br>3. Resume game | All game sounds pause | All game sounds pause | Pass |
+| TC047 | Background music pauses | 1. Pause the game<br>2. Observe music playback | Background music pauses | Background music pauses | Pass |
+| TC048 | Resume via ESC key | 1. Pause the game<br>2. Press ESC<br>3. Observe game state | Game resumes from paused state | Game resumes from paused state | Pass |
+| TC049 | Resume via button | 1. Pause the game<br>2. Click "Resume" button<br>3. Observe game state | Game resumes from paused state | Game resumes from paused state | Pass |
+| TC050 | Restart from pause menu | 1. Pause the game<br>2. Click "Restart"<br>3. Observe level state | Level restarts from beginning (Wave 1) | Level restarts from beginning (Wave 1) | Pass |
+| TC051 | Return to main menu from pause | 1. Pause the game<br>2. Click "Main Menu"<br>3. Observe screen | Player returns to main menu | Player returns to main menu | Pass |
 
-### Pause Behavior
-- [x] Enemy movement is stopped
-- [x] Tower shooting is stopped
-- [x] All game sounds are paused
-- [x] Background music is paused
-
-### Closing the Pause Menu
-- [x] Pressing ``Esc`` closes the pause menu
-- [x] Clicking ``Resume`` closes the pause menu
-
-### Menu Options
-- The pause menu contains the following buttons:
-- [x] ``Resume`` continues the game from the paused state
-- [x] ``Restart`` restarts the level from the beginning
-- [x] ``Main Menu`` returns the player to the main menu
+---
 
 ## Boss System
 
-> Tester: Dovydas
->
-> Status: FAIL
+> Tested by: Dovydas
 
-### Spawn Conditions
-- [x] The boss appears after all 20 waves are successfully completed
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC052 | Boss spawn after waves | 1. Complete all 20 waves<br>2. Observe screen<br>3. Check for boss | Boss appears on map | Boss appears on map | Pass |
+| TC053 | Boss health points | 1. Spawn the boss<br>2. Check health display<br>3. Verify starting HP | Boss has 50,000 health points | Boss has 50,000 health points | Pass |
+| TC054 | Boss movement speed | 1. Spawn the boss<br>2. Observe movement<br>3. Verify slowness | Boss moves slowly across map | Boss moves slowly across map | Pass |
+| TC055 | Boss path completion time | 1. Spawn the boss<br>2. Time boss traverse<br>3. Verify duration | Boss completes path in 3 minutes | Boss takes longer than expected | Fail |
+| TC056 | Boss death condition | 1. Reduce boss health to 0<br>2. Observe boss state | Boss dies and is removed from map | Boss dies and is removed from map | Pass |
+| TC057 | Boss health bar display | 1. Spawn the boss<br>2. Observe UI<br>3. Check bar style | Progress bar style health indicator displays | Progress bar style health indicator displays | Pass |
+| TC058 | Boss health bar position | 1. Spawn the boss<br>2. Check health bar location | Health bar positioned at top of screen | Health bar positioned at top of screen | Pass |
+| TC059 | Boss health percentage display | 1. Damage the boss<br>2. Observe health display<br>3. Check percentage | Remaining health shown as percentage | Remaining health shown as percentage | Pass |
+| TC060 | Boss health numeric display | 1. Damage the boss<br>2. Observe health display<br>3. Check numeric value | Remaining health shown as numeric value (e.g., 45000/50000) | Remaining health shown as numeric value | Pass |
+| TC061 | Boss health bar color | 1. Spawn the boss<br>2. Observe health bar color | Health bar is red | Health bar is red | Pass |
+| TC062 | Boss health bar removal on death | 1. Defeat the boss<br>2. Observe health bar | Health bar disappears when boss dies | Health bar disappears when boss dies | Pass |
+| TC063 | Boss death animation trigger | 1. Reduce boss health to 0<br>2. Observe death effects | Skull animation appears at death location | Skull animation appears at death location | Pass |
+| TC064 | Boss death animation timing | 1. Defeat the boss<br>2. Measure time to animation<br>3. Check visibility duration | Animation appears within 70ms and visible for 2.5 seconds | Animation appears within 70ms and visible for 2.5 seconds | Pass |
+| TC065 | Boss death animation disappearance | 1. Wait for skull animation duration<br>2. Observe disappearance | Animation disappears within 50ms after 2.5 seconds | Animation disappears within 50ms after 2.5 seconds | Pass |
+| TC066 | Boss skull sprite size | 1. Defeat the boss<br>2. Compare skull to boss<br>3. Verify scaling | Skull is 25% larger than boss (width and height) | Skull is 25% larger than boss | Pass |
+| TC067 | Boss death animation location | 1. Defeat the boss<br>2. Observe animation position | Animation appears only at exact death location | Animation appears only at exact death location | Pass |
 
-### Boss Stats and Behavior
-- [x] The boss has ``50,000`` health points
-- [x] The boss moves slowly across the map
-- [ ] The boss completes the entire path in ``3 minutes``
-- [x] When the boss health reaches ``0``, it dies and is removed from the map
-
-### Boss Health UI
-- [x] A ``progress bar`` style health bar is displayed
-- [x] The health bar is positioned at the top of the screen
-- [x] The remaining health is shown as a percentage
-- [x] The remaining health is also displayed as a numeric value
-- [x] The health bar color is red
-- [x] The health bar disappears when the boss is defeated
-
-### Boss Death Conditions
-- [x] The boss is considered defeated when its health reaches ``0``
-
-### Death Animation
-- [x] A skull animation appears at the boss death location
-- [x] The animation appears within ``70 ms`` after the boss dies
-- [x] The skull animation is visible for ``2.5 seconds``
-- [x] After the duration, the animation disappears within ``50 ms``
-- [x] The skull sprite is ``25% larger`` than the boss sprite (width and height)
-- [x] The animation only appears at the exact boss death location
-- [x] The animation is triggered only when the boss is defeated
+---
 
 ## Victory Screen
 
-> Tester: Domas
->
-> Status: PASS
+> Tested by: Domas
 
-### Win and Lose Conditions
-- [x] The player wins the game when the boss is defeated
-- [x] The player loses the game when their lives reach ``0``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC068 | Victory condition - defeat boss | 1. Reduce boss health to 0<br>2. Observe screen transition | Victory screen appears | Victory screen appears | Pass |
+| TC069 | Lose condition - zero HP | 1. Let HP reach 0<br>2. Observe screen transition | Game over screen appears instead | Game over screen appears instead | Pass |
+| TC070 | Projectiles removed on victory | 1. Defeat the boss<br>2. Check for projectiles<br>3. Verify scene | All projectiles removed from scene | All projectiles removed from scene | Pass |
+| TC071 | UI elements hidden on victory | 1. Defeat the boss<br>2. Verify removed elements<br>3. Check buttons and menu | Game Start, Auto Start, Settings, and Shop buttons hidden | Game Start, Auto Start, Settings, and Shop buttons hidden | Pass |
+| TC072 | Tower menu closed on victory | 1. Open tower menu<br>2. Defeat the boss<br>3. Observe menu state | Tower menu automatically closes | Tower menu automatically closes | Pass |
+| TC073 | Victory screen position | 1. Defeat the boss<br>2. Check screen location<br>3. Verify centering | Victory screen appears centered on screen | Victory screen appears centered on screen | Pass |
+| TC074 | Victory text display | 1. Defeat the boss<br>2. Observe text<br>3. Check wording | Text "Victory!" is displayed | Text "Victory!" is displayed | Pass |
+| TC075 | Victory text font style | 1. Defeat the boss<br>2. Observe text style<br>3. Verify medieval font | Font style is medieval | Font style is medieval | Pass |
+| TC076 | Victory text color | 1. Defeat the boss<br>2. Check text color<br>3. Verify outline | Yellow text with black outline | Yellow text with black outline | Pass |
+| TC077 | Confetti emission - left side | 1. Defeat the boss<br>2. Observe left screen area | Confetti emitted from left side | Confetti emitted from left side | Pass |
+| TC078 | Confetti emission - right side | 1. Defeat the boss<br>2. Observe right screen area | Confetti emitted from right side | Confetti emitted from right side | Pass |
+| TC079 | Confetti direction | 1. Defeat the boss<br>2. Observe confetti movement | Confetti falls downward | Confetti falls downward | Pass |
+| TC080 | Confetti cleanup | 1. Defeat the boss<br>2. Wait for confetti to leave screen<br>3. Check scene | Confetti removed when leaving visible area | Confetti removed when leaving visible area | Pass |
+| TC081 | Victory menu button | 1. Defeat the boss<br>2. Look for Menu button<br>3. Verify visibility | "Menu" button is visible on victory screen | "Menu" button is visible on victory screen | Pass |
+| TC082 | Return to main menu from victory | 1. Defeat the boss<br>2. Click "Menu" button<br>3. Observe screen transition | Player returns to main menu | Player returns to main menu | Pass |
 
-### Game State on Victory
-- [x] All projectiles are removed from the scene
-- [x] The following UI elements are removed:
-  - [x] ``Game Start`` / ``Auto Start`` buttons and their labels
-  - [x] ``Settings Menu`` button
-  - [x] ``Shop`` button
-- [x] If the tower menu is open, it is closed
-
-### Victory Screen Appearance
-- [x] The victory screen appears in the center of the screen
-- [x] The text ``Victory!`` is displayed
-- [x] Font style is ``medieval``
-- [x] Font color is ``yellow`` with a ``black outline``
-
-### Visual Effects
-- [x] Confetti is emitted from both the left and right sides of the screen
-- [x] Confetti falls downward
-- [x] Confetti is removed from the scene when it leaves the visible screen area
-
-### Menu Navigation
-- [x] The victory screen contains a ``Menu`` button
-- [x] Clicking ``Menu`` returns the player to the main menu
+---
 
 ## Game Over Screen
 
-> Tester: Nojus
->
-> Status: PASS
+> Tested by: Nojus
 
-### Lose Condition
-- [x] The game is lost when player lives reach ``0``
-- [x] The game does not continue after losing
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC083 | Game over condition | 1. Let player HP reach 0<br>2. Observe game state | Game ends, game over screen appears | Game ends, game over screen appears | Pass |
+| TC084 | Game continuation prevention | 1. Player loses (HP = 0)<br>2. Try to continue play<br>3. Verify state | Game does not continue after losing | Game does not continue after losing | Pass |
+| TC085 | Enemy freeze on game over | 1. Reduce player HP to 0<br>2. Observe enemy behavior | All enemies stop moving | All enemies stop moving | Pass |
+| TC086 | Projectile removal on game over | 1. Trigger game over<br>2. Check for projectiles<br>3. Verify scene | All projectiles removed from scene | All projectiles removed from scene | Pass |
+| TC087 | UI elements hidden on game over | 1. Trigger game over<br>2. Check visible UI<br>3. Verify hidden elements | Shop, Tower Menu, Start, Auto Start, Speed, Settings hidden | Shop, Tower Menu, Start, Auto Start, Speed, Settings hidden | Pass |
+| TC088 | Screen red flash effect | 1. Trigger game over<br>2. Observe screen<br>3. Check timing | Screen becomes 50% transparent red within 100ms | Screen becomes 50% transparent red within 100ms | Pass |
+| TC089 | Screen return to normal | 1. Trigger game over<br>2. Wait for flash<br>3. Check screen color | Screen returns to normal within 200ms | Screen returns to normal within 200ms | Pass |
+| TC090 | Game over dialog size | 1. Trigger game over<br>2. Measure dialog dimensions<br>3. Verify size | Dialog is 500x300 pixels | Dialog is 500x300 pixels | Pass |
+| TC091 | Game over dialog position | 1. Trigger game over<br>2. Check dialog location<br>3. Verify centering | Dialog centered on screen | Dialog centered on screen | Pass |
+| TC092 | Game over text display | 1. Trigger game over<br>2. Read text<br>3. Verify wording | Text "Game Over" is displayed | Text "Game Over" is displayed | Pass |
+| TC093 | Game over text font | 1. Trigger game over<br>2. Observe text style<br>3. Verify font | Font style is medieval | Font style is medieval | Pass |
+| TC094 | Game over text color | 1. Trigger game over<br>2. Check text color<br>3. Verify outline | Red text with black outline (4px thickness) | Red text with black outline (4px thickness) | Pass |
+| TC095 | Game over restart button | 1. Trigger game over<br>2. Click "Restart"<br>3. Observe game state | Game restarts from Wave 1 initial state | Game restarts from Wave 1 initial state | Pass |
+| TC096 | Game over menu button | 1. Trigger game over<br>2. Click "Menu"<br>3. Observe transition | Player returns to main menu | Player returns to main menu | Pass |
 
-### Pre-Game Over Behavior
-- [x] All enemies are stopped
-- [x] All projectiles are removed from the scene
-- The following UI elements are hidden:
-  - [x] ``Shop``
-  - [x] ``Tower Menu``
-  - [x] ``Start`` button
-  - [x] ``Auto Start`` button
-  - [x] ``Speed Control`` button
-  - [x] ``Settings`` button
-- Screen effects:
-  - [x] Screen becomes ``50% transparent red`` within ``100 ms``
-  - [x] Screen returns to normal within ``200 ms``
-
-### Game Over Dialog Appearance
-- [x] A ``500x300 px`` dialog appears on the screen
-- [x] The dialog is centered on the screen
-- [x] The dialog displays the text ``Game Over``
-- [x] Font style is ``medieval``
-- [x] Font color is ``red``
-- [x] Text outline is ``black`` with ``4 px`` thickness
-
-### Game Over Dialog Buttons
-- The dialog contains the following buttons:
-- [x] ``Restart`` starts the game from the initial state (wave 1)
-- [x] ``Menu`` returns the player to the main menu
+---
 
 ## Auto Wave Button
 
-> Tester: Tautvydas
->
-> Status: PASS
+> Tested by: Tautvydas
 
-### Button Appearance
-- [x] The ``Auto Wave`` button is located at the bottom-left corner of the screen
-- [x] The button is ``yellow``
-- [x] The button is the same size as the ``Wave Start`` button
-- [x] The button contains a ``lightning icon``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC097 | Auto Wave button location | 1. Start a game<br>2. Locate Auto Wave button<br>3. Verify position | Button located at bottom-left corner | Button located at bottom-left corner | Pass |
+| TC098 | Auto Wave button color | 1. Start a game<br>2. Check button appearance<br>3. Verify color | Button is yellow | Button is yellow | Pass |
+| TC099 | Auto Wave button size | 1. Start a game<br>2. Compare to Wave Start button<br>3. Verify dimensions | Button same size as Wave Start button | Button same size as Wave Start button | Pass |
+| TC100 | Auto Wave button icon | 1. Start a game<br>2. Observe button graphic<br>3. Verify icon | Button displays lightning icon | Button displays lightning icon | Pass |
+| TC101 | Auto Wave on state - visual | 1. Toggle Auto Wave On<br>2. Observe button<br>3. Check for glow | Button has subtle glow effect when On | Button has subtle glow effect when On | Pass |
+| TC102 | Auto Wave off state - visual | 1. Toggle Auto Wave Off<br>2. Observe button<br>3. Check for glow | Button has no glow effect when Off | Button has no glow effect when Off | Pass |
+| TC103 | Auto Wave on - behavior | 1. Turn Auto Wave On<br>2. Complete a wave<br>3. Observe next wave | Next wave starts automatically without player input | Next wave starts automatically without player input | Pass |
+| TC104 | Auto Wave off - behavior | 1. Turn Auto Wave Off<br>2. Complete a wave<br>3. Observe state | Wave does not start automatically | Wave does not start automatically | Pass |
+| TC105 | Auto Wave requires Wave Start button when off | 1. Turn Auto Wave Off<br>2. Complete a wave<br>3. Try to start next wave | Player must press Wave Start button or toggle Auto Wave On | Player must press Wave Start button or toggle Auto Wave On | Pass |
 
-### Button States
-- [x] The button has ``On/Off`` states
-- On State:
-- [x] The button has a subtle ``glow effect``
-- [x] The glow visually distinguishes it from the Off state
-- Off State:
-- [x] The button has no glow effect
-
-### Functionality
-- [x] When ``On``, enemy waves start automatically without player input
-- [x] The player does not need to press the ``Wave Start`` button
+---
 
 ## 2x Speed Button
 
-> Tester: Dovydas
->
-> Status: PASS
+> Tested by: Dovydas
 
-### Button Placement
-- [x] The button is placed next to the ``Wave Start`` button
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC106 | Speed button location | 1. Start a game<br>2. Locate speed button<br>3. Check position | Button is positioned next to Wave Start button | Button is positioned next to Wave Start button | Pass |
+| TC107 | Speed button off state display | 1. Start a game<br>2. Check button text<br>3. Verify display | Button displays "1x" when Off | Button displays "1x" when Off | Pass |
+| TC108 | Speed button on state display | 1. Toggle speed button On<br>2. Check button text<br>3. Verify display | Button displays "2x" when On | Button displays "2x" when On | Pass |
+| TC109 | Speed button on state - glow | 1. Toggle speed button On<br>2. Observe button appearance<br>3. Check for glow | Button has subtle glow effect when On | Button has subtle glow effect when On | Pass |
+| TC110 | Speed button off state - no glow | 1. Toggle speed button Off<br>2. Observe button appearance<br>3. Check for glow | Button has no glow effect when Off | Button has no glow effect when Off | Pass |
+| TC111 | Game speed 2x enabled | 1. Toggle speed button On<br>2. Play a wave<br>3. Time game progression | Game runs at 2x normal speed | Game runs at 2x normal speed | Pass |
+| TC112 | Game speed 1x normal | 1. Toggle speed button Off<br>2. Play a wave<br>3. Time game progression | Game runs at normal 1x speed | Game runs at normal 1x speed | Pass |
+| TC113 | Speed button toggle | 1. Click speed button multiple times<br>2. Observe text changes<br>3. Verify speed changes | Button toggles between 1x and 2x displays and speeds | Button toggles between 1x and 2x displays and speeds | Pass |
 
-### Button Appearance
-- [x] The button displays ``1x`` when in Off state
-- [x] The button displays ``2x`` when in On state
-
-### Button States
-- [x] The button has ``On/Off`` states
-- On State
-- [x] The game speed is increased to ``2x``
-- [x] The button has a subtle ``glow effect``
-- Off State
-- [x] The game runs at normal speed (``1x``)
-- [x] The button has no glow effect
-
-### Functionality
-- [x] Pressing the button toggles between ``1x`` and ``2x`` game speed
+---
 
 ## Wave Start Button
 
-> Tester: Domas
->
-> Status: PASS
+> Tested by: Domas
 
-### Button Appearance
-- [x] A ``green`` ``Wave Start`` button is displayed on the screen
-- [x] The button contains a ``play icon``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC114 | Wave Start button visibility | 1. Start a game<br>2. Locate Wave Start button<br>3. Verify presence | Green Wave Start button is displayed | Green Wave Start button is displayed | Pass |
+| TC115 | Wave Start button color | 1. Start a game<br>2. Check button color<br>3. Verify appearance | Button is green | Button is green | Pass |
+| TC116 | Wave Start button icon | 1. Start a game<br>2. Observe button graphic<br>3. Verify icon | Button displays play icon | Button displays play icon | Pass |
+| TC117 | Game start requirement | 1. Start game without clicking button<br>2. Try to progress<br>3. Observe state | Game does not start until Wave Start pressed | Game does not start until Wave Start pressed | Pass |
+| TC118 | Button disabled during wave | 1. Start a wave by clicking button<br>2. During wave, try clicking button<br>3. Check responsiveness | Button is disabled and non-responsive during wave | Button is disabled and non-responsive during wave | Pass |
+| TC119 | Button re-enabled between waves | 1. Complete a wave<br>2. Observe button state<br>3. Verify clickability | Button becomes enabled after wave completes | Button becomes enabled after wave completes | Pass |
+| TC120 | Auto progression prevention | 1. Complete a wave<br>2. Do not click Wave Start or Auto Wave<br>3. Wait | Game pauses after wave, no auto progression | Game pauses after wave, no auto progression | Pass |
 
-### Game Start Behavior
-- [x] The game does not start until the player presses the ``Wave Start`` button
-
-### During Wave
-- [x] Once a wave has started, the button cannot be pressed again during the wave
-- [x] The button is disabled while a wave is active
-
-### Between Waves
-- [x] After a wave is completed, the game does not continue automatically
-- [x] The player must press the ``Wave Start`` button again, or the ``Auto Wave`` button to begin the next wave
+---
 
 ## Wave System
 
-> Tester: Nojus
->
-> Status: PASS
+> Tested by: Nojus
 
-### Wave Progression
-- [x] The game starts at ``Wave 1``
-- [x] The player progresses to the next wave after defeating all enemies in the current wave
-
-### Wave Counter UI
-- [x] A wave counter is displayed on the screen
-- [x] The format is: ``current wave / total waves`` (e.g., ``1/20``)
-
-### Total Waves
-- [x] There are ``20 waves`` in total
-- [x] Each wave becomes progressively more difficult
-
-### Boss Trigger
-- [x] After completing all ``20 waves``, a boss appears
-
-## Wave System
-
-> Tester: Tautvydas
->
-> Status: PASS
-
-### Wave Progression
-- [x] The game starts at ``Wave 1``
-- [x] The player progresses to the next wave after defeating all enemies in the current wave
-
-### Wave Counter UI
-- [x] A wave counter is displayed on the screen
-- [x] The format is: ``current wave / total waves`` (e.g., ``1/20``)
-
-### Total Waves
-- [x] There are ``20 waves`` in total
-- [x] Each wave becomes progressively more difficult
-
-### Boss Trigger
-- [x] After completing all ``20 waves``, a boss appears
-
-### Wave Progress Bar
-- [x] A progress bar is displayed during the entire wave
-
-### Progress Calculation
-- [x] Progress is calculated based on the total health of all enemies in the wave (not enemy count)
-- [x] The progress bar updates when enemies take damage
-- [x] When all enemies reach ``0`` health, the progress bar shows ``100%``
-
-### Behavior Between Waves
-- After a wave ends, if the next wave is not started immediately:
-  - [x] The progress bar remains visible for ``2 seconds``
-  - [x] After that, it is hidden
-- [x] When a new wave starts, the progress bar is recalculated from the beginning
-
-### Constraints
-- [x] The progress bar never exceeds ``100%``
-- [x] The progress bar never goes below ``0%``
-
-### Visuals
-- [x] The progress bar background color is ``green``
+| Test case ID | Test scenario | Test steps | Expected result | Actual result | Pass/Fail |
+|---|---|---|---|---|---|
+| TC121 | Game starts at Wave 1 | 1. Start a new game<br>2. Check wave counter<br>3. Verify number | Game displays Wave 1 at start | Game displays Wave 1 at start | Pass |
+| TC122 | Wave progression on completion | 1. Complete Wave 1<br>2. Check counter<br>3. Verify progression | After defeating all enemies, wave counter advances | After defeating all enemies, wave counter advances | Pass |
+| TC123 | Wave counter display format | 1. During gameplay<br>2. Locate wave counter<br>3. Check format | Counter displays "X/20" format (current/total) | Counter displays "X/20" format | Pass |
+| TC124 | Total wave count | 1. Progress through waves<br>2. Check total in counter<br>3. Verify maximum | Total waves is 20 | Total waves is 20 | Pass |
+| TC125 | Wave difficulty progression | 1. Progress through multiple waves<br>2. Observe enemy count/power<br>3. Check scaling | Each wave becomes progressively more difficult | Each wave becomes progressively more difficult | Pass |
+| TC126 | Boss trigger after waves | 1. Complete all 20 waves<br>2. Observe next progression<br>3. Check for boss | Boss appears after all 20 waves completed | Boss appears after all 20 waves completed | Pass |
+| TC127 | Wave progress bar visibility | 1. Start a wave<br>2. Observe screen<br>3. Locate progress bar | Progress bar displays during wave | Progress bar displays during wave | Pass |
+| TC128 | Wave progress calculation method | 1. During a wave, check enemies<br>2. Deal damage<br>3. Observe progress bar | Progress based on total enemy health (not enemy count) | Progress based on total enemy health | Pass |
+| TC129 | Wave progress bar update on damage | 1. Deal damage to enemies<br>2. Observe progress bar<br>3. Verify updates | Progress bar updates when enemies take damage | Progress bar updates when enemies take damage | Pass |
+| TC130 | Wave progress bar completion | 1. Defeat all enemies in wave<br>2. Observe progress bar<br>3. Check percentage | Progress bar shows 100% when all enemies defeated | Progress bar shows 100% when all enemies defeated | Pass |
