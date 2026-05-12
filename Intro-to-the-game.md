@@ -59,9 +59,9 @@ Here you can do the following things:
 - **Restart** the game from wave 1 (your currency and HP resets)
 - Exit to the **Main menu** (this saves the game state until you close the program itself)
 
-<img width="438" height="160" alt="image" src="https://github.com/user-attachments/assets/2bb2d2a5-2689-4d54-a27b-1d8190934c5a" />
-
 ### Wave system
+
+<img width="438" height="160" alt="image" src="https://github.com/user-attachments/assets/2bb2d2a5-2689-4d54-a27b-1d8190934c5a" />
 
 The wave system is pretty straightforward:
 - Toggle the yellow button for **wave auto start**
