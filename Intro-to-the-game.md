@@ -73,9 +73,9 @@ Starting the wave increases the wave counter and disables the wave start button 
 
 After completing 20 waves you can fight the boss. If you finish the boss you complete the game.
 
-<img width="84" height="321" alt="image" src="https://github.com/user-attachments/assets/132d5dfa-d6a9-47a1-b0df-fba9b30f02b7" />
-
 ### Shop menu
+
+<img width="84" height="321" alt="image" src="https://github.com/user-attachments/assets/132d5dfa-d6a9-47a1-b0df-fba9b30f02b7" />
 
 To enter the tower shop menu you must click on the menu on the right.
 
