@@ -33,7 +33,18 @@ This section describes all the towers and enemy types in the game.
 | **Weak (Pig)** | 30 | 140 | 10 |
 | **Boss (Tractor)** | 50 000 | 10 | - |
 
-* **Normal (Villager):** A balanced enemy with no specific traits.
-* **Strong (Tractor):** A "Tank". It has high health, so high-damage (DPS) towers are needed to defeat it, but it moves slowly.
-* **Weak (Pig):** A very fast target. It can easily slip past slower towers, so quick reaction is required.
-* **Boss (Tractor):** Extremely high HP and very slow movement. Takes 50% reduced damage from both normal and sniper towers.
+<img width="52" height="71" alt="image" src="https://github.com/user-attachments/assets/f4f2efca-beff-4e24-bbce-1cbedee11401" />
+
+**Normal (Villager):** A balanced enemy with no specific traits.
+
+<img width="59" height="61" alt="image" src="https://github.com/user-attachments/assets/d43b5857-ae71-4a10-85d1-2309472579b2" />
+
+**Strong (Tractor):** A "Tank". It has high health, so high-damage (DPS) towers are needed to defeat it, but it moves slowly.
+
+<img width="50" height="53" alt="image" src="https://github.com/user-attachments/assets/33b63ef7-6af9-443c-b51c-374d5c335167" />
+
+**Weak (Pig):** A very fast target. It can easily slip past slower towers, so quick reaction is required.
+
+<img width="167" height="163" alt="image" src="https://github.com/user-attachments/assets/b1f3dc20-6d0f-49a7-bb87-f1c25754e847" />
+
+**Boss (Tractor):** Extremely high HP and very slow movement. Takes 50% reduced damage from both normal and sniper towers.
