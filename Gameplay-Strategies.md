@@ -21,7 +21,7 @@ A good early game setup usually focuses on:
 - Placing multiple **Tower** towers near path corners
 - Covering as much path distance as possible
 
-<img width="900" height="1026" alt="Screenshot 2026-05-13 143559" src="https://github.com/user-attachments/assets/71ae2843-90da-4295-ae43-8b5531068a5c" />
+<img width="720" height="820" alt="Screenshot 2026-05-13 143559" src="https://github.com/user-attachments/assets/71ae2843-90da-4295-ae43-8b5531068a5c" />
 
 Because waves become harder over time, building a strong early economy and defense is important.
 
@@ -38,7 +38,7 @@ A common strategy is:
 2. Place a **Money factory** if your income becomes too low
 3. Continue expanding your defenses afterwards
 
-<img width="710" height="422" alt="Screenshot 2026-05-13 143710" src="https://github.com/user-attachments/assets/2573c092-e79f-4c1f-899c-2a47aee0a6db" />
+<img width="568" height="337" alt="Screenshot 2026-05-13 143710" src="https://github.com/user-attachments/assets/2573c092-e79f-4c1f-899c-2a47aee0a6db" />
 
 ## Enemy resistances
 
@@ -69,7 +69,7 @@ This strategy works especially well because:
 
 This becomes especially important for the final boss with 50k HP.
 
-<img width="672" height="1020" alt="Screenshot 2026-05-13 143822" src="https://github.com/user-attachments/assets/40a5577b-797b-4228-a4b2-5453964ec276" />
+<img width="537" height="816" alt="Screenshot 2026-05-13 143822" src="https://github.com/user-attachments/assets/40a5577b-797b-4228-a4b2-5453964ec276" />
 
 ## Final wave preparation
 
