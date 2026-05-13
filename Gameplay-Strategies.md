@@ -1,4 +1,4 @@
-# Gameplay Strategies
+# Basic gameplay Strategies
 
 This page covers a few useful strategies and mechanics that can help you survive all 20 waves and defeat the final boss.
 
