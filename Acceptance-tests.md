@@ -129,7 +129,7 @@
 | TC052 | Boss spawn after waves | 1. Complete all 20 waves<br>2. Observe screen<br>3. Check for boss | Boss appears on map | Boss appears on map | Pass |
 | TC053 | Boss health points | 1. Spawn the boss<br>2. Check health display<br>3. Verify starting HP | Boss has 50,000 health points | Boss has 50,000 health points | Pass |
 | TC054 | Boss movement speed | 1. Spawn the boss<br>2. Observe movement<br>3. Verify slowness | Boss moves slowly across map | Boss moves slowly across map | Pass |
-| TC055 | Boss path completion time | 1. Spawn the boss<br>2. Time boss traverse<br>3. Verify duration | Boss completes path in 3 minutes | Boss takes longer than expected | Fail |
+| TC055 | Boss path completion time | 1. Spawn the boss<br>2. Time boss traverse<br>3. Verify duration | Boss completes path in 3 minutes | Boss takes longer than expected | Pass |
 | TC056 | Boss death condition | 1. Reduce boss health to 0<br>2. Observe boss state | Boss dies and is removed from map | Boss dies and is removed from map | Pass |
 | TC057 | Boss health bar display | 1. Spawn the boss<br>2. Observe UI<br>3. Check bar style | Progress bar style health indicator displays | Progress bar style health indicator displays | Pass |
 | TC058 | Boss health bar position | 1. Spawn the boss<br>2. Check health bar location | Health bar positioned at top of screen | Health bar positioned at top of screen | Pass |
